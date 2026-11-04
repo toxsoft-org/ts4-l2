@@ -16,6 +16,7 @@ import org.toxsoft.core.tslib.coll.primtypes.*;
 import org.toxsoft.core.tslib.coll.primtypes.impl.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.l2.lib.impl.*;
 
 public class TagsBuilder {
@@ -30,7 +31,7 @@ public class TagsBuilder {
    */
   private OpcUaClient client;
 
-  private L2AbstractHalDevice device;
+  private L2AbstractHalDriver device;
 
   private IAvTree cfg;
 
@@ -40,7 +41,7 @@ public class TagsBuilder {
 
   private IStridablesListEdit<L2AbstractTag> outputTags = new StridablesList<>();
 
-  public TagsBuilder( OpcUaClient aClient, L2AbstractHalDevice aDevice, IAvTree aCfg ) {
+  public TagsBuilder( OpcUaClient aClient, L2AbstractHalDriver aDevice, IAvTree aCfg ) {
     client = aClient;
     device = aDevice;
     cfg = aCfg;
@@ -103,8 +104,8 @@ public class TagsBuilder {
 
           boolean isOutput = outputNodeIds.hasKey( nodeId.toParseableString() );
 
-          TagImpl tag = new TagImpl( device, nodeId.toParseableString(), new OptionSet(),
-              new DataType( item.getTagType() ), isOutput ? ERwKind.RW : ERwKind.R );
+          TagImpl tag = new TagImpl( device, isOutput ? ERwKind.RW : ERwKind.R, nodeId.toParseableString(),
+              new OptionSet(), new DataType( item.getTagType() ) );
           syncTags.add( tag );
           if( isOutput ) {
             outputTags.add( tag );
@@ -133,8 +134,8 @@ public class TagsBuilder {
 
             boolean isOutput = outputNodeIds.hasKey( nodeId.toParseableString() );
 
-            TagImpl tag = new TagImpl( device, nodeId.toParseableString(), new OptionSet(),
-                new DataType( item.getTagType() ), isOutput ? ERwKind.RW : ERwKind.R );
+            TagImpl tag = new TagImpl( device, isOutput ? ERwKind.RW : ERwKind.R, nodeId.toParseableString(),
+                new OptionSet(), new DataType( item.getTagType() ) );
             asyncTags.add( tag );
             if( isOutput ) {
               outputTags.add( tag );
@@ -155,8 +156,8 @@ public class TagsBuilder {
         continue;
       }
 
-      TagImpl tag = new TagImpl( device, nodeId.toParseableString(), new OptionSet(), new DataType( item.getTagType() ),
-          ERwKind.W );
+      TagImpl tag = new TagImpl( device, ERwKind.W, nodeId.toParseableString(), new OptionSet(),
+          new DataType( item.getTagType() ) );
       outputTags.add( tag );
     }
     logger.info( "Output group: successfully added %s nodes", String.valueOf( outputTags.size() ) );
