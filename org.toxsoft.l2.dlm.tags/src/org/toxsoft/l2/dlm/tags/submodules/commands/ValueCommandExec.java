@@ -8,7 +8,7 @@ import org.toxsoft.core.tslib.av.impl.*;
 import org.toxsoft.core.tslib.coll.primtypes.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 
 /**

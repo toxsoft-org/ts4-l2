@@ -15,7 +15,7 @@ import org.toxsoft.core.tslib.coll.impl.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Условие возникновения события, логика которого программируется в скрипте, расположенном в конфигурационном файле.
@@ -171,6 +171,12 @@ public class ScriptEventCondition
 
       @Override
       public ERwKind kind() {
+        // TODO Auto-generated method stub
+        return null;
+      }
+
+      @Override
+      public IL2HalDriver driver() {
         // TODO Auto-generated method stub
         return null;
       }

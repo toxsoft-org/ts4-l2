@@ -20,7 +20,7 @@ import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Формирователь параметров события, логика которого программируется в скрипте, расположенном в конфигурационном файле.
@@ -186,6 +186,12 @@ public class ScriptParamFormer
       public void set( IAtomicValue aValue ) {
         // TODO Auto-generated method stub
 
+      }
+
+      @Override
+      public IL2HalDriver driver() {
+        // TODO Auto-generated method stub
+        return null;
       }
     };
 

@@ -22,9 +22,8 @@ import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.logs.impl.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.common.*;
-import org.toxsoft.l2.lib.dlms.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
+import org.toxsoft.l2.lib.impl.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 import org.toxsoft.uskat.core.api.sysdescr.*;
 import org.toxsoft.uskat.core.connection.*;
@@ -46,14 +45,13 @@ public class CommandsModule2
   private ILogger logger;
 
   /**
-   * Контекст подгружаемых модулей.
+   * Контекст нижнего уровня.
    */
   private IL2SharedContext context;
 
-  /**
-   * Информация о модуле DLM
-   */
-  private DlmInfo dlmInfo;
+  private IAvTree cfg;
+
+  private String moduleId;
 
   /**
    * Соединение с сервером.
@@ -94,14 +92,14 @@ public class CommandsModule2
    * @param aInstanceId
    * @param aComplexTagsContainer IComplexTagsContainer - контейнер сложных тегов.
    */
-  public CommandsModule2( IL2SharedContext aContext, DlmInfo aDlmInfo, String aInstanceId ) {// , IComplexTagsContainer
-                                                                                             // aComplexTagsContainer
-    // ) {
+  public CommandsModule2( IL2SharedContext aContext, IAvTree aCfg, String aModuleId ) {// , IComplexTagsContainer
+                                                                                       // aComplexTagsContainer
     context = aContext;
-    dlmInfo = aDlmInfo;
+    cfg = aCfg;
+    moduleId = aModuleId;
     // complexTagsContainer = aComplexTagsContainer;
 
-    logger = LoggerUtils.getLogger( this.getClass(), aDlmInfo.moduleId(), aInstanceId, OPC_MODULE_ID );
+    logger = LoggerUtils.getLogger( this.getClass(), aModuleId, OPC_MODULE_ID );
   }
 
   @Override
@@ -122,8 +120,7 @@ public class CommandsModule2
     boolean isConfigured = true;
 
     // если модуль не сконфигурирован - выбросить исключение
-    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_COMMAND_MODULE_CANT_BE_STARTED_FORMAT,
-        dlmInfo.moduleId() );
+    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_COMMAND_MODULE_CANT_BE_STARTED_FORMAT, moduleId );
 
     connection = context.net().getSkConnection();
     // TsIllegalStateRtException.checkFalse( connection.isConnected(), ERR_MSG_CONNECTION_TO_SERVER_IS_NOT_ESTABLISHED

@@ -12,8 +12,9 @@ import org.toxsoft.core.tslib.utils.logs.impl.*;
 import org.toxsoft.l2.dlm.tags.submodules.commands.*;
 import org.toxsoft.l2.dlm.tags.submodules.data.*;
 import org.toxsoft.l2.dlm.tags.submodules.events.*;
-import org.toxsoft.l2.lib.common.*;
-import org.toxsoft.l2.lib.dlms.*;
+import org.toxsoft.l2.lib.api.module.*;
+import org.toxsoft.l2.lib.api.module.dlm.*;
+import org.toxsoft.l2.lib.impl.*;
 
 /**
  * Модуль opc-моста.
@@ -41,10 +42,9 @@ public class OpcBridgeDlm
    * @param aInfo {@link IDlmInfo} - информация о модуле.
    * @param aContext {@link IDlmContext} - контекст нижнего уровня, в котором загружается модуль.
    */
-  protected OpcBridgeDlm( L2ModuleConfigFile aConfig, DlmInfo aDlmInfo ) {
-    super( aConfig, aDlmInfo );
-    String instanceId = "instanceId";// TODO
-    logger = LoggerUtils.getLogger( getClass(), aDlmInfo.moduleId(), instanceId );
+  protected OpcBridgeDlm( L2AbstractComponent<L2AbstractModule> aOwner, L2ModuleConfig aConfig ) {
+    super( aOwner, aConfig );
+    logger = LoggerUtils.getLogger( getClass(), aConfig.id() );
 
     modules = new ElemArrayList<>();
 
@@ -53,14 +53,14 @@ public class OpcBridgeDlm
     // modules.add( complexTagsModule );
 
     // подмодуль текущих данных
-    AbstractTsCoopCompMultiUse currDataModule = new DataModule( aConfig.cfg(), info(), instanceId );
+    AbstractTsCoopCompMultiUse currDataModule = new DataModule( owner().l2Context(), aConfig.cfg(), id() );
     modules.add( currDataModule );
 
-    AbstractTsCoopCompMultiUse eventModule = new EventModule( aConfig.cfg(), info(), instanceId );
+    AbstractTsCoopCompMultiUse eventModule = new EventModule( owner().l2Context(), aConfig.cfg(), id() );
     modules.add( eventModule );
 
     // создание модуля команд и установка в него модуля комплексных тегов
-    AbstractTsCoopCompMultiUse commandsModule = new CommandsModule( aConfig.cfg(), info(), instanceId );
+    AbstractTsCoopCompMultiUse commandsModule = new CommandsModule( owner().l2Context(), aConfig.cfg(), id() );
     modules.add( commandsModule );
 
     // dima 25.12.23 add rriModule
@@ -130,6 +130,12 @@ public class OpcBridgeDlm
   @Override
   protected boolean doStopping() {
     return true;
+  }
+
+  @Override
+  protected void doDestroy() {
+    // TODO Auto-generated method stub
+
   }
 
 }

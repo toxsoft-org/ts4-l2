@@ -1,7 +1,7 @@
 package org.toxsoft.l2.dlm.tags.submodules.commands;
 
 import org.toxsoft.core.tslib.coll.primtypes.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 
 /**
