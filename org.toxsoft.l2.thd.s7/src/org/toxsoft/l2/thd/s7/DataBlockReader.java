@@ -92,6 +92,16 @@ public class DataBlockReader
     public boolean isDirty() {
       return false;
     }
+
+    /**
+     * Обновляет значение тега значением считанным с S7
+     *
+     * @param aVal значение считанное с S7
+     */
+    void updateVal( IAtomicValue aVal ) {
+      value = aVal != null ? aVal : IAtomicValue.NULL;
+    }
+
   }
 
   private IListEdit<S7TagReader> readers = new ElemArrayList<>();
@@ -127,8 +137,6 @@ public class DataBlockReader
     if( !tagKind.equals( EKind.W ) ) {
       // read tagId
       String tagId = aTagDefinition.fields().getStr( TAG_ID );
-      // add suffix ".input"
-      tagId = tagId.concat( ".input" ); //$NON-NLS-1$
       // read offset in data block
       int tagBufferOffset = aTagDefinition.fields().getInt( TAG_BUFFER_OFFSET );
       // read tag value type
@@ -173,7 +181,7 @@ public class DataBlockReader
       IAtomicValue tagValue = tagReader.readTagValue( dataBuffer );
       // transfer actual value to DLM level
       ITag tag = dbTags.getByKey( tagReader.tagId() );
-      tag.set( tagValue );
+      ((ReadTagImpl)tag).updateVal( tagValue );
     }
   }
 }

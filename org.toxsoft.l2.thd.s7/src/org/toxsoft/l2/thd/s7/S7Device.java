@@ -167,30 +167,7 @@ public class S7Device
   @Override
   protected void closeApparatResources()
       throws Exception {
-    // TODO
-  }
-
-  // for test only
-  public void readValuesFromLL1()
-      throws TsMultipleApparatRtException {
-    LoggerUtils.debug( "DB count = %s", String.valueOf( dbReaders.size() ) );
-    for( DataBlockReader dbReader : dbReaders ) {
-      // just read whole block form Siemens only
-      int errCode = dbReader.readDB();
-      if( errCode != 0 ) {
-        LoggerUtils.error( "data block : %d, error code = ", dbReader.dbNumber(), errCode );
-      }
-    }
-    try {
-      Thread.sleep( REQUESTS_INTERVAL );
-    }
-    catch( InterruptedException e ) {
-      LoggerUtils.error( e );
-    }
-    for( DataBlockReader dbReader : dbReaders ) {
-      dbReader.fromBuffer2Tags();
-    }
-
+    // nop
   }
 
 }

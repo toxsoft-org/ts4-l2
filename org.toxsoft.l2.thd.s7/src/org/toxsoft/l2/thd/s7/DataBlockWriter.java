@@ -145,8 +145,6 @@ public class DataBlockWriter
     if( !tagType.equals( EKind.R ) ) {
       // read tagId
       String tagId = aTagDefinition.fields().getStr( TAG_ID );
-      // add suffix ".input"
-      tagId = tagId.concat( ".output" ); //$NON-NLS-1$
       // read offset in data block
       int tagBufferOffset = aTagDefinition.fields().getInt( TAG_BUFFER_OFFSET );
       // read tag type

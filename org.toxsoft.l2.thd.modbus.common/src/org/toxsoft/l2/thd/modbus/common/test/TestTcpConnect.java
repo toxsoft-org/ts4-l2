@@ -36,7 +36,7 @@ public class TestTcpConnect {
     // optSet.setStr( IP_PARAM_ID, "192.168.0.129" ); // БРВ №2
     // optSet.setStr( IP_PARAM_ID, "192.168.0.147" ); // рег. № 1225
     // optSet.setStr( IP_PARAM_ID, "192.168.0.131" ); // рег. № 1240 Элметро в АКО
-    optSet.setStr( IP_PARAM_ID, "172.27.232.2" ); // Vordaq
+    optSet.setStr( IP_PARAM_ID, "192.168.12.91" ); // Vordaq
     optSet.setInt( PORT_PARAM_ID, 502 );
 
     transactionCreator.config( optSet );
@@ -65,9 +65,9 @@ public class TestTcpConnect {
           readAOReg( adress, reg, regVal );
           break;
         case "ai":
-          readAIReg( adress, reg, regVal );
+          // readAIReg( adress, reg, regVal );
           // 0 is first register
-          // owenReadAIReg( 1, 0, 13 );
+          owenReadAIReg( 1, reg, regVal );
           // rmt59ReadAIReg( 1, 0x500, 9 );
           // rmt79ReadAIReg( 1, 0x4000, 4 );
           // vkm360ReadAIReg( 1, 4000, 2 );
