@@ -79,7 +79,7 @@ public class OneTagToOneParamFormer
 
   @Override
   public void formEventParamValues( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( bitIndex >= 0 ) {
       eventParamSetter.setGwidValue( AvUtils.avBool( ((tagValue.asInt() >> bitIndex) & 1) == 1 ), aTime );

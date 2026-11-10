@@ -32,13 +32,13 @@ public class OneIntTagChangedEventCondition
     TsIllegalArgumentRtException.checkFalse( aTags.size() == 1 );
 
     tag = aTags.values().get( 0 );
-    TsIllegalArgumentRtException.checkFalse( (tag.dataType().atomicType() == EAtomicType.INTEGER),
-        "tag %s must have int type", tag.id() );
+    TsIllegalArgumentRtException.checkFalse( (tag.atomicType() == EAtomicType.INTEGER), "tag %s must have int type",
+        tag.id() );
   }
 
   @Override
   public boolean isEventCondition( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( tagValue == null || tagValue.equals( IAtomicValue.NULL ) ) {
       return false;

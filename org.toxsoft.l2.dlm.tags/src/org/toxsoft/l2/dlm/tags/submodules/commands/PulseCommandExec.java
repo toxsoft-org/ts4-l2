@@ -39,7 +39,7 @@ public class PulseCommandExec
       pulseDuration = defaultPulseDuration;
     }
 
-    tag.set( AvUtils.avBool( true ) );
+    tag.write( AvUtils.avBool( true ) );
     // TODO
     // Dima, for debug
     logger.info( "Pulse tag id %s = TRUE", tag.id() ); //$NON-NLS-1$
@@ -51,7 +51,7 @@ public class PulseCommandExec
   public void doJob( long aTime ) {
     if( startTime > 0 ) {
       if( System.currentTimeMillis() > startTime + pulseDuration ) {
-        tag.set( AvUtils.avBool( false ) );
+        tag.write( AvUtils.avBool( false ) );
         startTime = 0;
       }
     }

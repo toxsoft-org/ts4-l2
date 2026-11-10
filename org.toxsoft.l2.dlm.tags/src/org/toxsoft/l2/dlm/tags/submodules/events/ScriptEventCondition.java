@@ -8,7 +8,6 @@ import javax.script.*;
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.impl.*;
-import org.toxsoft.core.tslib.av.metainfo.*;
 import org.toxsoft.core.tslib.av.opset.*;
 import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.coll.impl.*;
@@ -140,12 +139,12 @@ public class ScriptEventCondition
       }
 
       @Override
-      public void set( IAtomicValue aVal ) {
+      public void write( IAtomicValue aVal ) {
         // без реализации
       }
 
       @Override
-      public IAtomicValue get() {
+      public IAtomicValue read() {
         // return null;
         // return IAtomicValue.NULL;
         return AvUtils.avInt( 9 );
@@ -164,7 +163,7 @@ public class ScriptEventCondition
       }
 
       @Override
-      public IDataType dataType() {
+      public EAtomicType atomicType() {
         // TODO Auto-generated method stub
         return null;
       }
@@ -179,6 +178,12 @@ public class ScriptEventCondition
       public IL2HalDriver driver() {
         // TODO Auto-generated method stub
         return null;
+      }
+
+      @Override
+      public boolean isNewValueToRead() {
+        // TODO Auto-generated method stub
+        return false;
       }
 
     };

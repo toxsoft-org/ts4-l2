@@ -67,7 +67,7 @@ public class OneTagToChangedParamFormer
     TsIllegalArgumentRtException.checkFalse( aTags.size() == 1 );
 
     tag = aTags.values().get( 0 );
-    prevValue = tag.get();
+    prevValue = tag.read();
 
     for( IGwidValueSetter setter : aDataSetindexes ) {
       if( setter.gwid().kind() == EGwidKind.GW_EVENT_PARAM && setter.gwid().isSubProp() ) {
@@ -84,7 +84,7 @@ public class OneTagToChangedParamFormer
 
   @Override
   public void formEventParamValues( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     prevValueSetter.setGwidValue( prevValue, aTime );
     currValueSetter.setGwidValue( tagValue, aTime );

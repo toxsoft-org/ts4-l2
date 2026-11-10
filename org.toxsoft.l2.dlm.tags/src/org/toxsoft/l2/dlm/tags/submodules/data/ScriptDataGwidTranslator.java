@@ -8,10 +8,9 @@ import javax.script.*;
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.impl.*;
-import org.toxsoft.core.tslib.av.metainfo.*;
 import org.toxsoft.core.tslib.av.opset.*;
-import org.toxsoft.core.tslib.bricks.strid.coll.*;
 import org.toxsoft.core.tslib.bricks.strid.coll.impl.*;
+import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.gw.gwid.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
@@ -71,8 +70,7 @@ public class ScriptDataGwidTranslator
   }
 
   @Override
-  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters,
-      IStridablesList<IL2Tag> aTags ) {
+  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters, IList<IL2Tag> aTags ) {
 
     ScriptEngineManager mgr = new ScriptEngineManager();
     engine = mgr.getEngineByName( JAVA_SCRIPT_NAME );
@@ -153,12 +151,12 @@ public class ScriptDataGwidTranslator
       }
 
       @Override
-      public void set( IAtomicValue aVal ) {
+      public void write( IAtomicValue aVal ) {
         // без реализации
       }
 
       @Override
-      public IAtomicValue get() {
+      public IAtomicValue read() {
 
         return AvUtils.avInt( 5 );
       }
@@ -176,7 +174,7 @@ public class ScriptDataGwidTranslator
       }
 
       @Override
-      public IDataType dataType() {
+      public EAtomicType atomicType() {
         // TODO Auto-generated method stub
         return null;
       }
@@ -191,6 +189,12 @@ public class ScriptDataGwidTranslator
       public IL2HalDriver driver() {
         // TODO Auto-generated method stub
         return null;
+      }
+
+      @Override
+      public boolean isNewValueToRead() {
+        // TODO Auto-generated method stub
+        return false;
       }
     };
 

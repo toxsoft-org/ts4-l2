@@ -93,10 +93,10 @@ public class ValCommandByOneTagWithParamExec
 
   @Override
   protected void doExecCommand( IDtoCommand aCmd, long aTime ) {
-    cmdIdTag.set( AvUtils.avInt( cmdId ) );
+    cmdIdTag.write( AvUtils.avInt( cmdId ) );
     if( valueParamId.length() > 0 && aCmd.argValues().hasValue( valueParamId ) ) {
       IAtomicValue value = aCmd.argValues().getValue( valueParamId );
-      cmdArgTag.set( value );
+      cmdArgTag.write( value );
       logger.debug( "Value = %s", value.asString() ); //$NON-NLS-1$
     }
 

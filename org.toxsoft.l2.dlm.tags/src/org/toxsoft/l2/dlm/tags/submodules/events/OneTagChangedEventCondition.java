@@ -52,7 +52,7 @@ public class OneTagChangedEventCondition
 
   @Override
   public boolean isEventCondition( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( tagValue == null || !tagValue.isAssigned() || tagValue.equals( IAtomicValue.NULL ) ) {
       return false;
