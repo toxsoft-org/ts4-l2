@@ -26,10 +26,10 @@
         <Logger level="INFO"  name="org.toxsoft.uskat.s5.client.remote.S5BackendRemote" />        
         <Logger level="INFO"  name="org.toxsoft.uskat.s5.server" />
 
-
-
         <Logger level="ALL"   name="ru.toxsoft" />
-        
+        <Logger level="TRACE"  name="ru.toxsoft.l2.dlm.opc_bridge.submodules.commands" />
+        <Logger level="TRACE"  name="ru.toxsoft.l2.dlm.opc_bridge.submodules.events" />
+        ru.toxsoft.l2.dlm.opc_bridge.submodules.events
         <!-- Корневой логгер: уровень ERROR, выводит в оба аппендера -->
         <Root level="ALL">
             <AppenderRef ref="Console"/>
