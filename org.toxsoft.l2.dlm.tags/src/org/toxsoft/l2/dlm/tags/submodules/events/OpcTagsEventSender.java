@@ -9,14 +9,13 @@ import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.opset.*;
 import org.toxsoft.core.tslib.av.opset.impl.*;
-import org.toxsoft.core.tslib.bricks.strid.coll.*;
 import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.coll.impl.*;
 import org.toxsoft.core.tslib.gw.gwid.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.uskat.core.api.evserv.*;
 import org.toxsoft.uskat.core.connection.*;
 
@@ -247,7 +246,7 @@ public class OpcTagsEventSender
   }
 
   @Override
-  public void start( IGwidValueSetter[] aDataSetters, IGwidValueGetter[] aDataGetters, IStridablesList<IL2Tag> aTags ) {
+  public void start( IGwidValueSetter[] aDataSetters, IGwidValueGetter[] aDataGetters, IList<IL2Tag> aTags ) {
     // условия
     for( String condKey : conditions.keys() ) {
       IOpcTagsCondition condition = conditions.getByKey( condKey );
@@ -257,7 +256,10 @@ public class OpcTagsEventSender
       for( String tagKey : tagsConfig.keys() ) {
         TagConfig tc = tagsConfig.getByKey( tagKey );
         if( tc.isConditionInList( condKey ) || tagKey.equals( DEFAULT_TAG_ID ) ) {
-          condTags.put( tagKey, aTags.getByKey( tc.getTagId() ) );
+          IL2Tag tag = searchTagByPairDeviceTag( aTags, tc );
+          if( tag != null ) {
+            condTags.put( tagKey, tag );
+          }
         }
       }
 
@@ -273,7 +275,10 @@ public class OpcTagsEventSender
       for( String tagKey : tagsConfig.keys() ) {
         TagConfig tc = tagsConfig.getByKey( tagKey );
         if( tc.isParamFormerInList( formerKey ) || tagKey.equals( DEFAULT_TAG_ID ) ) {
-          formerTags.put( tagKey, aTags.getByKey( tc.getTagId() ) );
+          IL2Tag tag = searchTagByPairDeviceTag( aTags, tc );
+          if( tag != null ) {
+            formerTags.put( tagKey, tag );
+          }
         }
       }
 
@@ -282,6 +287,15 @@ public class OpcTagsEventSender
 
     logger.info( "Event sender for: '%s' - started", evenGwid.canonicalString() );
     isStarted = true;
+  }
+
+  private static IL2Tag searchTagByPairDeviceTag( IList<IL2Tag> aTags, TagConfig aTagCfg ) {
+    for( IL2Tag tag : aTags ) {
+      if( tag.id().equals( aTagCfg.getTagId() ) && tag.driver().id().equals( aTagCfg.getDeviceId() ) ) {
+        return tag;
+      }
+    }
+    return null;
   }
 
   private TagConfig createTagConfig( IAvTree aTagParams, IAvTree aDefaultTagParams ) {

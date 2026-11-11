@@ -7,7 +7,7 @@ import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Простое условие события - изменение значения тега (для float можно указать меру различия).
@@ -52,7 +52,7 @@ public class OneTagChangedEventCondition
 
   @Override
   public boolean isEventCondition( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( tagValue == null || !tagValue.isAssigned() || tagValue.equals( IAtomicValue.NULL ) ) {
       return false;

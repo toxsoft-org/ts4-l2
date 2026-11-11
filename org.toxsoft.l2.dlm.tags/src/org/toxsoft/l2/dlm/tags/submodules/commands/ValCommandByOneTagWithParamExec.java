@@ -11,7 +11,7 @@ import org.toxsoft.core.tslib.coll.primtypes.*;
 import org.toxsoft.core.tslib.utils.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 
 /**
@@ -93,10 +93,10 @@ public class ValCommandByOneTagWithParamExec
 
   @Override
   protected void doExecCommand( IDtoCommand aCmd, long aTime ) {
-    cmdIdTag.set( AvUtils.avInt( cmdId ) );
+    cmdIdTag.write( AvUtils.avInt( cmdId ) );
     if( valueParamId.length() > 0 && aCmd.argValues().hasValue( valueParamId ) ) {
       IAtomicValue value = aCmd.argValues().getValue( valueParamId );
-      cmdArgTag.set( value );
+      cmdArgTag.write( value );
       logger.debug( "Value = %s", value.asString() ); //$NON-NLS-1$
     }
 

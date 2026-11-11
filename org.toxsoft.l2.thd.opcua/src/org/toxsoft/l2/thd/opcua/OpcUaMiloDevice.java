@@ -15,13 +15,15 @@ import org.eclipse.milo.opcua.stack.core.types.builtin.unsigned.*;
 import org.eclipse.milo.opcua.stack.core.types.structured.*;
 import org.toxsoft.core.log4j.*;
 import org.toxsoft.core.tslib.av.avtree.*;
+import org.toxsoft.core.tslib.bricks.ctx.*;
 import org.toxsoft.core.tslib.bricks.strid.coll.*;
 import org.toxsoft.core.tslib.bricks.strid.coll.impl.*;
+import org.toxsoft.core.tslib.bricks.validator.*;
 import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
-import org.toxsoft.l2.lib.common.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.l2.lib.impl.*;
 
 /**
@@ -30,7 +32,7 @@ import org.toxsoft.l2.lib.impl.*;
  * @author max
  */
 public class OpcUaMiloDevice
-    extends L2AbstractHalDevice {
+    extends L2AbstractHalDriver {
 
   /**
    * Журнал работы
@@ -47,12 +49,11 @@ public class OpcUaMiloDevice
   private String user = new String();
   private String pass = new String();
 
-  public OpcUaMiloDevice( IL2SharedContext aL2Context, L2ModuleConfigFile aDeviceCfg ) {
-    super( aL2Context, aDeviceCfg );
+  public OpcUaMiloDevice( L2AbstractComponent<L2AbstractModule> aOwner, L2ModuleConfig aDeviceCfg ) {
+    super( aOwner, aDeviceCfg );
     // TODO Auto-generated constructor stub
   }
 
-  @Override
   protected IStridablesList<L2AbstractTag> doCreateTags() {
     IStridablesListEdit<L2AbstractTag> tags = new StridablesList<>();
     try {
@@ -71,12 +72,12 @@ public class OpcUaMiloDevice
               connectioEx.getMessage() );
         }
       }
-      TagsBuilder builder = new TagsBuilder( client, this, config() );
+      TagsBuilder builder = new TagsBuilder( client, this, moduleConfig().cfg() );
       builder.build();
       opcUaNodesReader = new NodesReader( client, builder.getSyncTags(), builder.getAsyncTags() );
       opcUaNodesWriter = new NodesWriter( client, builder.getOutputTags() );
 
-      IAvTree groupsConfig = config().nodes().findByKey( GROUPS_PARAM_NAME );
+      IAvTree groupsConfig = moduleConfig().cfg().nodes().findByKey( GROUPS_PARAM_NAME );
 
       opcUaNodesReader.config( groupsConfig );
       opcUaNodesWriter.config( groupsConfig );
@@ -173,6 +174,42 @@ public class OpcUaMiloDevice
     }
 
     return new AnonymousProvider();
+  }
+
+  @Override
+  protected ValidationResult doInit( ITsContextRo aArgs ) {
+    // TODO Auto-generated method stub
+    return null;
+  }
+
+  @Override
+  protected void doStart() {
+    // TODO Auto-generated method stub
+
+  }
+
+  @Override
+  protected void doDoJob() {
+    // TODO Auto-generated method stub
+
+  }
+
+  @Override
+  protected boolean doQueryStop() {
+    // TODO Auto-generated method stub
+    return false;
+  }
+
+  @Override
+  protected boolean doStopping() {
+    // TODO Auto-generated method stub
+    return false;
+  }
+
+  @Override
+  protected void doDestroy() {
+    // TODO Auto-generated method stub
+
   }
 
 }

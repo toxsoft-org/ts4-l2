@@ -12,7 +12,7 @@ import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.gw.gwid.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Формирователь параметров - простой проброс одного тега в один параметр
@@ -79,7 +79,7 @@ public class OneTagToOneParamFormer
 
   @Override
   public void formEventParamValues( long aTime ) {
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( bitIndex >= 0 ) {
       eventParamSetter.setGwidValue( AvUtils.avBool( ((tagValue.asInt() >> bitIndex) & 1) == 1 ), aTime );

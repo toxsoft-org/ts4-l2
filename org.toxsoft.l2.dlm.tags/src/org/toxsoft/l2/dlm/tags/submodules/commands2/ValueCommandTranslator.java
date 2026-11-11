@@ -3,10 +3,10 @@ package org.toxsoft.l2.dlm.tags.submodules.commands2;
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.impl.*;
-import org.toxsoft.core.tslib.bricks.strid.coll.*;
+import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Транслятор, подающий на тег указанное в команде значение.
@@ -55,7 +55,7 @@ public class ValueCommandTranslator
 
       int newBitValue = aValue.asBool() ? 1 : 0;
 
-      IAtomicValue currTagValue = aTag.get();
+      IAtomicValue currTagValue = aTag.read();
       int currTagValueInt = currTagValue.asInt();
 
       aLogger.debug( "bitIndex = %d, newBitVal = %d, currTagValue = %d", aBitIndex, newBitValue, currTagValueInt ); //$NON-NLS-1$
@@ -78,7 +78,7 @@ public class ValueCommandTranslator
 
     aLogger.debug( "Value = %s", aValue.asString() );
 
-    aTag.set( aValue );
+    aTag.write( aValue );
 
     // aLogger.debug( "in do exec isDirty = %s", String.valueOf( aTag.isDirty() ) ); //$NON-NLS-1$
   }
@@ -90,7 +90,7 @@ public class ValueCommandTranslator
   }
 
   @Override
-  public void start( IGwidValueSetter[] aDataSetters, IGwidValueGetter[] aDataGetters, IStridablesList<IL2Tag> aTags ) {
+  public void start( IGwidValueSetter[] aDataSetters, IGwidValueGetter[] aDataGetters, IList<IL2Tag> aTags ) {
     // TODO Auto-generated method stub
 
   }

@@ -23,9 +23,8 @@ import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.logs.impl.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.common.*;
-import org.toxsoft.l2.lib.dlms.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
+import org.toxsoft.l2.lib.impl.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 import org.toxsoft.uskat.core.api.sysdescr.*;
 import org.toxsoft.uskat.core.connection.*;
@@ -51,10 +50,7 @@ public class CommandsModule
    */
   private IL2SharedContext context;
 
-  /**
-   * Информация о модуле DLM
-   */
-  private DlmInfo dlmInfo;
+  private String moduleId;
 
   /**
    * Соединение с сервером.
@@ -107,14 +103,15 @@ public class CommandsModule
    * @param aInstanceId
    * @param aComplexTagsContainer IComplexTagsContainer - контейнер сложных тегов.
    */
-  public CommandsModule( IAvTree aCfg, DlmInfo aDlmInfo, String aInstanceId ) {// , IComplexTagsContainer
-                                                                               // aComplexTagsContainer
+  public CommandsModule( IL2SharedContext aContext, IAvTree aCfg, String aModuleId ) {// , IComplexTagsContainer
+    // aComplexTagsContainer
     // ) {
     cfg = aCfg;
-    dlmInfo = aDlmInfo;
+    moduleId = aModuleId;
+    context = aContext;
     // complexTagsContainer = aComplexTagsContainer;
 
-    logger = LoggerUtils.getLogger( this.getClass(), aDlmInfo.moduleId(), aInstanceId, OPC_MODULE_ID );
+    logger = LoggerUtils.getLogger( this.getClass(), moduleId, OPC_MODULE_ID );
   }
 
   @Override
@@ -203,8 +200,7 @@ public class CommandsModule
     boolean isConfigured = true;
 
     // если модуль не сконфигурирован - выбросить исключение
-    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_COMMAND_MODULE_CANT_BE_STARTED_FORMAT,
-        dlmInfo.moduleId() );
+    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_COMMAND_MODULE_CANT_BE_STARTED_FORMAT, moduleId );
 
     connection = context.net().getSkConnection();
     // TsIllegalStateRtException.checkFalse( connection.isConnected(), ERR_MSG_CONNECTION_TO_SERVER_IS_NOT_ESTABLISHED

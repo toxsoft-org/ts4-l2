@@ -2,10 +2,10 @@ package org.toxsoft.l2.dlm.tags.submodules.data;
 
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
-import org.toxsoft.core.tslib.bricks.strid.coll.*;
+import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Реализация простейшего передатчика - один тег на одно данное.
@@ -34,7 +34,7 @@ public class OneToOneDataGwidTranslator
 
   @Override
   public boolean translate( long aTime ) {
-    IAtomicValue newVal = tag.get();
+    IAtomicValue newVal = tag.read();
 
     if( newVal == null || newVal.equals( IAtomicValue.NULL ) || !newVal.isAssigned() ) {
       return false;
@@ -67,8 +67,7 @@ public class OneToOneDataGwidTranslator
   }
 
   @Override
-  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters,
-      IStridablesList<IL2Tag> aTags ) {
+  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters, IList<IL2Tag> aTags ) {
     dataSetter = aDataSetindexes[0];
     tag = aTags.get( 0 );
   }

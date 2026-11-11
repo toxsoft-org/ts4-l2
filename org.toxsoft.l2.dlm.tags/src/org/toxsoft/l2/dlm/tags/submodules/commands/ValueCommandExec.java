@@ -8,7 +8,7 @@ import org.toxsoft.core.tslib.av.impl.*;
 import org.toxsoft.core.tslib.coll.primtypes.*;
 import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.uskat.core.api.cmdserv.*;
 
 /**
@@ -59,7 +59,7 @@ public class ValueCommandExec
 
       int newBitValue = aValue.asBool() ? 1 : 0;
 
-      IAtomicValue currTagValue = aTag.get();
+      IAtomicValue currTagValue = aTag.read();
       int currTagValueInt = currTagValue.asInt();
 
       aLogger.debug( "bitIndex = %d, newBitVal = %d, currTagValue = %d", aBitIndex, newBitValue, currTagValueInt ); //$NON-NLS-1$
@@ -82,7 +82,7 @@ public class ValueCommandExec
 
     aLogger.debug( "Value = %s", aValue.asString() );
 
-    aTag.set( aValue );
+    aTag.write( aValue );
 
     // aLogger.debug( "in do exec isDirty = %s", String.valueOf( aTag.isDirty() ) ); //$NON-NLS-1$
   }

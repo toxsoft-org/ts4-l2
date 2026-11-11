@@ -12,9 +12,8 @@ import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.logs.impl.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.common.*;
-import org.toxsoft.l2.lib.dlms.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
+import org.toxsoft.l2.lib.impl.*;
 import org.toxsoft.uskat.core.connection.*;
 
 /**
@@ -34,15 +33,12 @@ public class DataModule
 
   private IAvTree cfg;
 
+  private String moduleId;
+
   /**
    * Контекст..
    */
   private IL2SharedContext context;
-
-  /**
-   * Информация о модуле DLM
-   */
-  private DlmInfo dlmInfo;
 
   /**
    * Инициализатор.
@@ -66,12 +62,12 @@ public class DataModule
    * @param aDlmInfo IDlmInfo - информация о DLM
    * @param aInstanceId
    */
-  public DataModule( IAvTree aCfg, DlmInfo aDlmInfo, String aInstanceId ) {
+  public DataModule( IL2SharedContext aContext, IAvTree aCfg, String aModuleId ) {
+    context = aContext;
     cfg = aCfg;
-    dlmInfo = aDlmInfo;
-
+    moduleId = aModuleId;
     // TODO
-    logger = LoggerUtils.getLogger( this.getClass(), aDlmInfo.moduleId(), aInstanceId, OPC_MODULE_ID );
+    logger = LoggerUtils.getLogger( this.getClass(), aModuleId, OPC_MODULE_ID );
   }
 
   @Override
@@ -102,8 +98,7 @@ public class DataModule
   protected void doStart() {
     boolean isConfigured = true;
     // если модуль не сконфигурирован - выбросить исключение
-    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_CURR_MODULE_CANT_BE_STARTED_FORMAT,
-        dlmInfo.moduleId() );
+    TsIllegalStateRtException.checkFalse( isConfigured, ERR_MSG_CURR_MODULE_CANT_BE_STARTED_FORMAT, moduleId );
 
     ISkConnection connection = context.net().getSkConnection();
     TsIllegalStateRtException.checkFalse( connection.state() != ESkConnState.ACTIVE, "Not connected" );
@@ -132,7 +127,7 @@ public class DataModule
     // регистрация слушателя состояния соединеня с целью обозначения данных в сервисе качества
     // context.network().getSkConnection().addConnectionListener( connectionListener );
 
-    logger.info( MSG_CURR_DATA_MODULE_IS_STARTED_FORMAT, dlmInfo.moduleId() );
+    logger.info( MSG_CURR_DATA_MODULE_IS_STARTED_FORMAT, moduleId );
 
   }
 

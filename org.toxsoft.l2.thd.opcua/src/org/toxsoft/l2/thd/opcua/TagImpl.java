@@ -4,13 +4,14 @@ import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.metainfo.*;
 import org.toxsoft.core.tslib.av.opset.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 import org.toxsoft.l2.lib.impl.*;
 
 public class TagImpl
     extends L2AbstractTag {
 
-  protected TagImpl( L2AbstractHalDevice aDevice, String aId, IOptionSet aParams, IDataType aDataType, ERwKind aKind ) {
-    super( aDevice, aId, aParams, aDataType, aKind );
+  protected TagImpl( L2AbstractHalDriver aDevice, ERwKind aKind, String aId, IOptionSet aParams, IDataType aDataType ) {
+    super( aDevice, aKind, aId, aParams, aDataType );
     // TODO Auto-generated constructor stub
   }
 

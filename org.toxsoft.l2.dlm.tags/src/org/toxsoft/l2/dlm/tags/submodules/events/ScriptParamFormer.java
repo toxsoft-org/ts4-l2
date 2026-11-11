@@ -10,7 +10,6 @@ import javax.script.*;
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.impl.*;
-import org.toxsoft.core.tslib.av.metainfo.*;
 import org.toxsoft.core.tslib.av.opset.*;
 import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.coll.impl.*;
@@ -20,7 +19,7 @@ import org.toxsoft.core.tslib.utils.errors.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.core.tslib.utils.rwkind.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Формирователь параметров события, логика которого программируется в скрипте, расположенном в конфигурационном файле.
@@ -152,7 +151,7 @@ public class ScriptParamFormer
       }
 
       @Override
-      public IAtomicValue get() {
+      public IAtomicValue read() {
         // return null;
         // return IAtomicValue.NULL;
         return AvUtils.avInt( 9 );
@@ -177,15 +176,27 @@ public class ScriptParamFormer
       }
 
       @Override
-      public IDataType dataType() {
+      public EAtomicType atomicType() {
         // TODO Auto-generated method stub
         return null;
       }
 
       @Override
-      public void set( IAtomicValue aValue ) {
+      public void write( IAtomicValue aValue ) {
         // TODO Auto-generated method stub
 
+      }
+
+      @Override
+      public IL2HalDriver driver() {
+        // TODO Auto-generated method stub
+        return null;
+      }
+
+      @Override
+      public boolean isNewValueToRead() {
+        // TODO Auto-generated method stub
+        return false;
       }
     };
 

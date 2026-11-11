@@ -3,10 +3,10 @@ package org.toxsoft.l2.dlm.tags.submodules.data;
 import org.toxsoft.core.tslib.av.*;
 import org.toxsoft.core.tslib.av.avtree.*;
 import org.toxsoft.core.tslib.av.impl.*;
-import org.toxsoft.core.tslib.bricks.strid.coll.*;
+import org.toxsoft.core.tslib.coll.*;
 import org.toxsoft.core.tslib.utils.logs.*;
 import org.toxsoft.l2.dlm.tags.*;
-import org.toxsoft.l2.lib.hal.*;
+import org.toxsoft.l2.lib.api.module.hal.*;
 
 /**
  * Реализация передатчика - один Integer тег на массив Boolean данных.
@@ -39,7 +39,7 @@ public class OneIntToManyBoolDataGwidTranslator
   @Override
   public boolean translate( long aTime ) {
     boolean result = false;
-    IAtomicValue tagValue = tag.get();
+    IAtomicValue tagValue = tag.read();
 
     if( tagValue == null || tagValue.equals( IAtomicValue.NULL ) ) {
       return false;
@@ -68,8 +68,7 @@ public class OneIntToManyBoolDataGwidTranslator
   }
 
   @Override
-  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters,
-      IStridablesList<IL2Tag> aTags ) {
+  public void start( IGwidValueSetter[] aDataSetindexes, IGwidValueGetter[] aDataGetters, IList<IL2Tag> aTags ) {
     // inDataSetIndex = aDataSetindexes[0];
     tag = aTags.get( 0 );
   }
