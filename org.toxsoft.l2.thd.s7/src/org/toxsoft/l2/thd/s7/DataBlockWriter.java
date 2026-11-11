@@ -105,7 +105,7 @@ public class DataBlockWriter
 
   private IStringMapEdit<S7TagWriter> writers = new StringMap<>();
 
-  private boolean bufferDirty = false;
+  private volatile boolean bufferDirty = false;
 
   /**
    * Constructor.
@@ -120,7 +120,7 @@ public class DataBlockWriter
   /**
    * Здесь только запись целиком блока на S7 сервер
    */
-  public void writeDB() {
+  synchronized void writeDB() {
     if( bufferDirty ) {
       int errCode = s7Server.WriteArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
       if( errCode == 0 ) {
@@ -183,8 +183,14 @@ public class DataBlockWriter
     }
   }
 
-  void fromTags2OutputBuffer() {
-    // update db buffer from actual tag values
+  synchronized void fromTags2OutputBuffer() {
+    if( bufferDirty ) {
+      // wait until complete current changes
+      return;
+    }
+    // get actuall buffer values
+    s7Server.ReadArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
+    // update db buffer from dirty tags values
     for( ITag tag : dbTags ) {
       WriteTagImpl writeTag = (WriteTagImpl)tag;
       if( writeTag.isDirty() ) {

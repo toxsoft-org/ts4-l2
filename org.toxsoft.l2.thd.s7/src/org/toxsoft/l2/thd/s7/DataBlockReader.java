@@ -35,12 +35,14 @@ public class DataBlockReader
   static class ReadTagImpl
       implements ITag {
 
-    private IAtomicValue value = IAtomicValue.NULL;
+    private IAtomicValue      value = IAtomicValue.NULL;
+    private final EAtomicType valueType;
 
     private String id;
 
-    public ReadTagImpl( String aId ) {
+    public ReadTagImpl( String aId, EAtomicType aValueType ) {
       this.id = aId;
+      valueType = aValueType;
     }
 
     @Override
@@ -70,7 +72,7 @@ public class DataBlockReader
 
     @Override
     public EAtomicType valueType() {
-      return value.atomicType();
+      return valueType;
     }
 
     @Override
@@ -165,7 +167,7 @@ public class DataBlockReader
       }
       TsIllegalStateRtException.checkNull( reader );
       readers.add( reader );
-      dbTags.put( tagId, new ReadTagImpl( tagId ) );
+      dbTags.put( tagId, new ReadTagImpl( tagId, tagValueType ) );
       // tune buffer size
       @SuppressWarnings( "null" )
       int dataBufferRightBorder = tagBufferOffset + reader.tagValBufferSize();
