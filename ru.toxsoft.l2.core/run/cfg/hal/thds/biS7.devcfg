@@ -58,36 +58,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_57.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_57.valType_Integer",
@@ -572,102 +542,12 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_44.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_44.valType_Integer",
                             tag.buffer.offset = 44,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 60,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
                           }
                           ,
                           {
@@ -922,21 +802,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0",
@@ -952,21 +817,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2",
@@ -974,21 +824,6 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock4.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -1049,36 +884,6 @@ DeviceConfig =
                             tag.buffer.offset = 48,
                             tag.kind = "R",
                             tag.value.type.id = "Float"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
                           }
                           ,
                           {
@@ -1571,102 +1376,12 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_44.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_44.valType_Integer",
                             tag.buffer.offset = 44,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 60,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
                           }
                           ,
                           {
@@ -1921,21 +1636,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0",
@@ -1951,21 +1651,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2",
@@ -1973,21 +1658,6 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock5.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -2048,36 +1718,6 @@ DeviceConfig =
                             tag.buffer.offset = 48,
                             tag.kind = "R",
                             tag.value.type.id = "Float"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
                           }
                           ,
                           {
@@ -2570,102 +2210,12 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_44.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_44.valType_Integer",
                             tag.buffer.offset = 44,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 60,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
                           }
                           ,
                           {
@@ -2920,21 +2470,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0",
@@ -2950,21 +2485,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2",
@@ -2972,21 +2492,6 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock2.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -3047,36 +2552,6 @@ DeviceConfig =
                             tag.buffer.offset = 48,
                             tag.kind = "R",
                             tag.value.type.id = "Float"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
                           }
                           ,
                           {
@@ -3569,102 +3044,12 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_44.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_44.valType_Integer",
                             tag.buffer.offset = 44,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 60,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
                           }
                           ,
                           {
@@ -3919,21 +3304,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0",
@@ -3949,21 +3319,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2",
@@ -3971,21 +3326,6 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock3.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -4046,36 +3386,6 @@ DeviceConfig =
                             tag.buffer.offset = 48,
                             tag.kind = "R",
                             tag.value.type.id = "Float"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_56.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 56,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
                           }
                           ,
                           {
@@ -4568,102 +3878,12 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_44.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_44.valType_Integer",
                             tag.buffer.offset = 44,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_R.tagOffset_60.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 60,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
                           }
                           ,
                           {
@@ -4918,21 +4138,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_41.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 41,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_0",
@@ -4948,21 +4153,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_2",
@@ -4970,21 +4160,6 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock1.tagKind_W.tagOffset_42.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 42,
-                            tag.kind = "W",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -5427,36 +4602,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_6.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_6",
-                            tag.buffer.offset = 24,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 6
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_7.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_7",
-                            tag.buffer.offset = 24,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 7
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_25.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_25.valType_Boolean.bitNumber_0",
@@ -5604,21 +4749,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_0.valType_Boolean.bitNumber_6.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_0.valType_Boolean.bitNumber_6",
-                            tag.buffer.offset = 0,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 6
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_6.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_6.valType_Integer",
@@ -5653,81 +4783,6 @@ DeviceConfig =
                             tag.buffer.offset = 14,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_18.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_18.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 18,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -5860,6 +4915,21 @@ DeviceConfig =
                             tag.kind = "W",
                             tag.value.type.id = "Boolean",
                             bit.number = 3
+                          }
+                          ,
+                          {
+                          }
+                        }
+                        ,
+                        {
+                          false,
+                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_W.tagOffset_32.valType_Boolean.bitNumber_0.def",
+                          {
+                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock30.tagKind_W.tagOffset_32.valType_Boolean.bitNumber_0",
+                            tag.buffer.offset = 32,
+                            tag.kind = "W",
+                            tag.value.type.id = "Boolean",
+                            bit.number = 0
                           }
                           ,
                           {
@@ -6273,36 +5343,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_6.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_6",
-                            tag.buffer.offset = 24,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 6
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_7.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_24.valType_Boolean.bitNumber_7",
-                            tag.buffer.offset = 24,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 7
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_25.valType_Boolean.bitNumber_0.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_25.valType_Boolean.bitNumber_0",
@@ -6450,21 +5490,6 @@ DeviceConfig =
                         ,
                         {
                           false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_0.valType_Boolean.bitNumber_6.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_0.valType_Boolean.bitNumber_6",
-                            tag.buffer.offset = 0,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 6
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
                           "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_6.valType_Integer.def",
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_6.valType_Integer",
@@ -6499,81 +5524,6 @@ DeviceConfig =
                             tag.buffer.offset = 14,
                             tag.kind = "R",
                             tag.value.type.id = "Integer"
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_18.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_18.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 18,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_0.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_0",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 0
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_1.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_1",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 1
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_2.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_2",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 2
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_3.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_R.tagOffset_30.valType_Boolean.bitNumber_3",
-                            tag.buffer.offset = 30,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 3
                           }
                           ,
                           {
@@ -6711,6 +5661,21 @@ DeviceConfig =
                           {
                           }
                         }
+                        ,
+                        {
+                          false,
+                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_W.tagOffset_32.valType_Boolean.bitNumber_0.def",
+                          {
+                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock31.tagKind_W.tagOffset_32.valType_Boolean.bitNumber_0",
+                            tag.buffer.offset = 32,
+                            tag.kind = "W",
+                            tag.value.type.id = "Boolean",
+                            bit.number = 0
+                          }
+                          ,
+                          {
+                          }
+                        }
                       ]
                     }
                   }
@@ -6783,21 +5748,6 @@ DeviceConfig =
                             tag.kind = "R",
                             tag.value.type.id = "Boolean",
                             bit.number = 3
-                          }
-                          ,
-                          {
-                          }
-                        }
-                        ,
-                        {
-                          false,
-                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock65.tagKind_R.tagOffset_1.valType_Boolean.bitNumber_5.def",
-                          {
-                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock65.tagKind_R.tagOffset_1.valType_Boolean.bitNumber_5",
-                            tag.buffer.offset = 1,
-                            tag.kind = "R",
-                            tag.value.type.id = "Boolean",
-                            bit.number = 5
                           }
                           ,
                           {
@@ -6883,6 +5833,20 @@ DeviceConfig =
                           {
                             tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock65.tagKind_R.tagOffset_24.valType_Float",
                             tag.buffer.offset = 24,
+                            tag.kind = "R",
+                            tag.value.type.id = "Float"
+                          }
+                          ,
+                          {
+                          }
+                        }
+                        ,
+                        {
+                          false,
+                          "tag.tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock65.tagKind_R.tagOffset_12.valType_Float.def",
+                          {
+                            tag.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1.dataBlock65.tagKind_R.tagOffset_12.valType_Float",
+                            tag.buffer.offset = 12,
                             tag.kind = "R",
                             tag.value.type.id = "Float"
                           }
