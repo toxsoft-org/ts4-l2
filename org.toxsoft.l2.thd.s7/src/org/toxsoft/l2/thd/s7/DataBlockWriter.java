@@ -82,10 +82,10 @@ public class DataBlockWriter
 
     @Override
     public void set( IAtomicValue aVal ) {
-      if( value != aVal ) {
-        value = aVal;
-        setDirty( true );
-      }
+      // if( value != aVal ) {
+      value = aVal;
+      setDirty( true );
+      // }
     }
 
     @Override
