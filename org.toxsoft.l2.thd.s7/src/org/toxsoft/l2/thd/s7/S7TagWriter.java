@@ -36,7 +36,7 @@ public class S7TagWriter
       case BOOLEAN:
         boolean boolVal = aValue.asBool();
         S7.SetBitAt( aDataBuffer, bufferOffset, bitNumber, boolVal );
-        LoggerUtils.debug( "write to DB5%d.DBX%d.%d   boolVal = %b \n", dbNumber, bufferOffset, bitNumber, boolVal );
+        LoggerUtils.debug( "write to DB%d.DBX%d.%d   boolVal = %b \n", dbNumber, bufferOffset, bitNumber, boolVal );
         break;
       case FLOATING:
         float fVal = aValue.asFloat();
