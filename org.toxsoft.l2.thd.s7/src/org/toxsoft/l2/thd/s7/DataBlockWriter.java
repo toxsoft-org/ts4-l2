@@ -105,7 +105,7 @@ public class DataBlockWriter
 
   private IStringMapEdit<S7TagWriter> writers = new StringMap<>();
 
-  private volatile boolean bufferDirty = false;
+  // private volatile boolean bufferDirty = false;
 
   /**
    * Constructor.
@@ -121,17 +121,17 @@ public class DataBlockWriter
    * Здесь только запись целиком блока на S7 сервер
    */
   synchronized void writeDB() {
-    if( bufferDirty ) {
-      int errCode = s7Server.WriteArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
-      if( errCode == 0 ) {
-        bufferDirty = false;
-        // clear all tags dirty marks
-        for( ITag tag : dbTags ) {
-          WriteTagImpl writeTag = (WriteTagImpl)tag;
-          writeTag.setDirty( false );
-        }
-      }
-    }
+    // if( bufferDirty ) {
+    // int errCode = s7Server.WriteArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
+    // if( errCode == 0 ) {
+    // bufferDirty = false;
+    // // clear all tags dirty marks
+    // for( ITag tag : dbTags ) {
+    // WriteTagImpl writeTag = (WriteTagImpl)tag;
+    // writeTag.setDirty( false );
+    // }
+    // }
+    // }
   }
 
   /**
@@ -184,10 +184,10 @@ public class DataBlockWriter
   }
 
   synchronized void fromTags2OutputBuffer() {
-    if( bufferDirty ) {
-      // wait until complete current changes
-      return;
-    }
+    // if( bufferDirty ) {
+    // // wait until complete current changes
+    // return;
+    // }
     // get actuall buffer values
     s7Server.ReadArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
     // update db buffer from dirty tags values
@@ -196,7 +196,12 @@ public class DataBlockWriter
       if( writeTag.isDirty() ) {
         S7TagWriter writer = writers.getByKey( writeTag.tagId() );
         writer.writeValue2Buffer( dataBuffer, writeTag.get() );
-        bufferDirty = true;
+        // сразу пишем в контроллер
+        int errCode = s7Server.WriteArea( S7.S7AreaDB, dbNumber, 0, bufferSize, dataBuffer );
+        if( errCode == 0 ) {
+          writeTag.setDirty( false );
+        }
+        // bufferDirty = true;
       }
     }
   }
