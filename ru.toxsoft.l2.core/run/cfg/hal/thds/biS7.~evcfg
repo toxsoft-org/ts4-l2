@@ -19,7 +19,7 @@ DeviceConfig =
           "tcp_ip_address_192_168_12_39_rack_0_slot_1",
           {
             device.id = "tcp_ip_address_192_168_12_39_rack_0_slot_1",
-            IP = "192.168.12.39",
+            IP = "192.168.0.1",
             rack = 0,
             slot = 1
           }
