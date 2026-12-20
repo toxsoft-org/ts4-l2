@@ -160,6 +160,10 @@ public class DataBlockWriter
           break;
         case INTEGER:
           writer = new S7TagWriter( tagId, dbNumber, tagValueType, tagBufferOffset );
+          if( aTagDefinition.fields().hasKey( VAL_BUF_SIZE ) ) {
+            int valBufSize = aTagDefinition.fields().getInt( VAL_BUF_SIZE );
+            writer.setValBufSize( valBufSize );
+          }
           break;
         case NONE:
           break;
