@@ -43,11 +43,24 @@ public class S7TagReader
         tagValue = AvUtils.avFloat( fVal );
         LoggerUtils.debug( "read from DB%d.DBD%d  fVal = %.2f \n", dbNumber, bufferOffset, fVal );
         break;
-      case INTEGER:
-        int iVal = S7.GetWordAt( aDataBuffer, bufferOffset );
-        tagValue = AvUtils.avInt( iVal );
-        LoggerUtils.debug( "read from DB%d.DBW%d  iVal = %d \n", dbNumber, bufferOffset, iVal );
+      case INTEGER: {
+        if( valBufSize == 2 ) {
+          int iVal = S7.GetWordAt( aDataBuffer, bufferOffset );
+          tagValue = AvUtils.avInt( iVal );
+          LoggerUtils.debug( "read from DB%d.DBW%d  iVal = %d \n", dbNumber, bufferOffset, iVal );
+        }
+        if( valBufSize == 4 ) {
+          int lVal = S7.GetDIntAt( aDataBuffer, bufferOffset );
+          tagValue = AvUtils.avInt( lVal );
+          LoggerUtils.debug( "read from DB%d.DBW%d  lVal = %d \n", dbNumber, bufferOffset, lVal );
+        }
+        if( valBufSize == 1 ) {
+          int shortVal = S7.GetShortAt( aDataBuffer, bufferOffset );
+          tagValue = AvUtils.avInt( shortVal );
+          LoggerUtils.debug( "read from DB%d.DBW%d  iVal = %d \n", dbNumber, bufferOffset, shortVal );
+        }
         break;
+      }
       case NONE:
         break;
       case STRING:
@@ -60,4 +73,5 @@ public class S7TagReader
     }
     return tagValue;
   }
+
 }

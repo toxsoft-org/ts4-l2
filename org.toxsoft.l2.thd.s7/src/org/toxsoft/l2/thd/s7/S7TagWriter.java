@@ -44,9 +44,22 @@ public class S7TagWriter
         LoggerUtils.debug( "write to DB%d.DBD%d  fVal = %.2f\n", dbNumber, bufferOffset, fVal );
         break;
       case INTEGER:
-        int iVal = aValue.asInt();
-        S7.SetWordAt( aDataBuffer, bufferOffset, iVal );
-        LoggerUtils.debug( "write to DB%d.DBW%d  iVal = %d \n", dbNumber, bufferOffset, iVal );
+        if( valBufSize == 2 ) {
+          int iVal = aValue.asInt();
+          S7.SetWordAt( aDataBuffer, bufferOffset, iVal );
+          LoggerUtils.debug( "write to DB%d.DBW%d  iVal = %d \n", dbNumber, bufferOffset, iVal );
+        }
+        if( valBufSize == 4 ) {
+          int dVal = aValue.asInt();
+          S7.SetDIntAt( aDataBuffer, bufferOffset, dVal );
+          LoggerUtils.debug( "write to DB%d.DBD%d  dVal = %d \n", dbNumber, bufferOffset, dVal );
+        }
+        if( valBufSize == 1 ) {
+          int sVal = aValue.asInt();
+          S7.SetShortAt( aDataBuffer, bufferOffset, sVal );
+          LoggerUtils.debug( "write to DB%d.DBB%d  sVal = %d \n", dbNumber, bufferOffset, sVal );
+        }
+
         break;
       case NONE:
         break;

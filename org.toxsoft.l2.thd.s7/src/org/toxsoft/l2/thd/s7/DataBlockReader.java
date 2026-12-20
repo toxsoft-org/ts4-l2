@@ -152,9 +152,14 @@ public class DataBlockReader
         case FLOATING:
           reader = new S7TagReader( tagId, dbNumber, tagValueType, tagBufferOffset );
           break;
-        case INTEGER:
+        case INTEGER: {
           reader = new S7TagReader( tagId, dbNumber, tagValueType, tagBufferOffset );
+          if( aTagDefinition.fields().hasKey( VAL_BUF_SIZE ) ) {
+            int valBufSize = aTagDefinition.fields().getInt( VAL_BUF_SIZE );
+            reader.setValBufSize( valBufSize );
+          }
           break;
+        }
         case NONE:
           break;
         case STRING:

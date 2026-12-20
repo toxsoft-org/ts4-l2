@@ -27,6 +27,7 @@ public interface IS7ThdConstants {
   String TAG_BUFFER_OFFSET = "tag.buffer.offset";
   String TAG_VALUE_TYPE_ID = "tag.value.type.id";
   String BIT_NUMBER        = "bit.number";
+  String VAL_BUF_SIZE      = "val.buf.size";
   String TAG_KIND_ID       = "tag.kind";         // «R\W\RW»
 
 }

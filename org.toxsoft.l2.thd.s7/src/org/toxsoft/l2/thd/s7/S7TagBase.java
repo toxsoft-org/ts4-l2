@@ -23,6 +23,11 @@ public class S7TagBase {
 
   protected int bitNumber = -1;
 
+  /**
+   * длина буфера значения
+   */
+  protected int valBufSize = -1;
+
   protected IAtomicValue tagValue = IAtomicValue.NULL;
 
   /**
@@ -51,6 +56,7 @@ public class S7TagBase {
         retVal = 4;
         break;
       case INTEGER:
+        retVal = valBufSize > 2 ? valBufSize : 2;
         break;
       case NONE:
         break;
@@ -67,6 +73,13 @@ public class S7TagBase {
 
   String tagId() {
     return tagId;
+  }
+
+  /**
+   * @param aValBufSize размер буфера значения
+   */
+  public void setValBufSize( int aValBufSize ) {
+    valBufSize = aValBufSize;
   }
 
 }
