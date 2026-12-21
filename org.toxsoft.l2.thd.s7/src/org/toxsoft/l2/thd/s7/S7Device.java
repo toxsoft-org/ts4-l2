@@ -37,6 +37,15 @@ public class S7Device
   private static final S7Client Client = new S7Client();
 
   /**
+   * Текущее состояние здоровья - не живой, нет связи
+   */
+  private int currHealth = 0;
+
+  /**
+   * IP to connect
+   */
+  private String                     IP_address;
+  /**
    * массив читателей из блоков данных
    */
   private IListEdit<DataBlockReader> dbReaders = new ElemArrayList<>();
@@ -98,14 +107,16 @@ public class S7Device
   }
 
   @SuppressWarnings( { "nls", "boxing" } )
-  private static void configConnection( IOptionSet aConnectionParams ) {
-    String IpAddress = aConnectionParams.getStr( DEVICE_IP_ADDRESS, TsLibUtils.EMPTY_STRING );
+  private void configConnection( IOptionSet aConnectionParams ) {
+    IP_address = aConnectionParams.getStr( DEVICE_IP_ADDRESS, TsLibUtils.EMPTY_STRING );
     int rack = aConnectionParams.getInt( DEVICE_RACK, 0 ); // Default 0 for S7300
     int slot = aConnectionParams.getInt( DEVICE_SLOT, 2 ); // Default 2 for S7300
     Client.SetConnectionType( S7.OP );
-    int Result = Client.ConnectTo( IpAddress, rack, slot );
+    int Result = Client.ConnectTo( IP_address, rack, slot );
     if( Result == 0 ) {
-      LoggerUtils.debug( "Connected to IP : %s (Rack=%d, Slot= %d)", IpAddress, rack, slot );
+      // обновляем здоровье
+      currHealth = 100;
+      LoggerUtils.debug( "Connected to IP : %s (Rack=%d, Slot= %d)", IP_address, rack, slot );
       LoggerUtils.debug( "PDU negotiated : %d bytes", Client.PDULength() );
     }
   }
@@ -129,7 +140,22 @@ public class S7Device
       // just read whole block form Siemens only
       int errCode = dbReader.readDB();
       if( errCode != 0 ) {
-        LoggerUtils.error( "data block : %d, error code = ", dbReader.dbNumber(), errCode );
+        LoggerUtils.error( "data block : %d, error code = %d", dbReader.dbNumber(), errCode );
+        if( errCode == S7Client.errTCPDataSend ) {
+          Client.Disconnect();
+          errCode = Client.Connect();
+          if( errCode != 0 ) {
+            LoggerUtils.error( "Fail to reconnect to S7 device (IP address: %s), error code = %d", IP_address,
+                errCode );
+            currHealth = 0;
+            // не имеет смысла продолжать, выходим
+            return;
+          }
+          else {
+            currHealth = 100;
+            LoggerUtils.debug( "Reconnection to S7 device (IP address: %s) complete", IP_address );
+          }
+        }
       }
     }
     try {
@@ -168,6 +194,26 @@ public class S7Device
   protected void closeApparatResources()
       throws Exception {
     // nop
+  }
+
+  /**
+   * Возвращает степень исправности в процентах (0-100).
+   *
+   * @return int - степень исправности.
+   */
+  @Override
+  public int getHealth() {
+    return currHealth;
+  }
+
+  /**
+   * Относительный вклад в исправность системы (1-10).
+   *
+   * @return int - вклад в исправность системы.
+   */
+  @Override
+  public int getWeight() {
+    return 10;
   }
 
 }
